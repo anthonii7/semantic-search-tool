@@ -1,0 +1,9 @@
+Streamlit is a Python library for building web apps without writing HTML or JavaScript.
+
+The most important idea in Streamlit is the re-run model. Every time a user clicks a button or changes a widget, the whole script runs again from the top.
+
+Because the script re-runs, normal variables reset on every interaction. st.session_state keeps values between runs, using the pattern if "key" not in st.session_state.
+
+st.columns places things side by side, st.sidebar holds controls, and st.tabs splits content into separate views.
+
+@st.cache_data saves the result of a function like an API call, and @st.cache_resource keeps objects like database clients from being created again.

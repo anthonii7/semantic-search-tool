@@ -1,0 +1,9 @@
+When you type a URL, the browser first asks DNS for the server's IP address, then sends an HTTP request.
+
+HTML gives a page its structure. Semantic tags like header, nav, main, article, and footer describe what each part of the page is.
+
+CSS styles the page. The box model goes content, padding, border, then margin, from the inside out.
+
+Flexbox lines up elements in a row or column and controls the spacing and wrapping between them.
+
+JavaScript fetch calls an API from the browser. fetch only throws on network errors, so you must check response.ok for errors like 404.

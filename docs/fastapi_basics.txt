@@ -1,0 +1,9 @@
+FastAPI is a modern Python web framework for building APIs.
+
+FastAPI uses Pydantic models for automatic data validation. When a request has the wrong data, FastAPI returns a 422 error with a message that explains what is wrong.
+
+FastAPI generates interactive documentation at /docs. The docs stay in sync with the code because they are built from the type hints.
+
+Routers split endpoints into separate files, like auth.py and tasks.py, so the main app file stays small.
+
+Dependencies such as get_db give each request its own database session and close it when the request is done.

@@ -1,0 +1,9 @@
+An embedding turns text into a list of numbers that captures its meaning. Texts with similar meanings get similar vectors.
+
+Cosine similarity compares the direction of two vectors. A score near 1.0 means the texts mean almost the same thing.
+
+Semantic search finds results by meaning, so a query can match a document even when they share no words.
+
+Long documents are split into chunks before embedding. Overlap between chunks keeps ideas that cross a boundary from being lost.
+
+ChromaDB is a vector database. It stores embeddings in collections and returns distances, where a lower distance means a closer match.

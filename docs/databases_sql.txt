@@ -1,0 +1,9 @@
+A relational database stores data in tables made of rows and columns.
+
+SQL SELECT reads data, and WHERE filters it so only matching rows come back. ORDER BY sorts the results.
+
+A primary key uniquely identifies each row. A foreign key stores the primary key of a row in another table to connect them.
+
+A JOIN combines rows from two tables using a shared column, such as matching tasks to the user who owns them.
+
+SQLAlchemy is an ORM. It lets you work with database tables as Python classes instead of writing raw SQL.
